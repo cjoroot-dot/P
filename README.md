@@ -11,7 +11,7 @@
 改动 `D:\DS\P\` 下的文件后，在 PowerShell 执行：
 
 ```powershell
-D:\DS\P\deploy.ps1 -Message "描述这次改动"
+D:\DS\P\deploy.cmd "描述这次改动"
 ```
 
 脚本会 `add -A` → `commit` → `push`，GitHub Pages 通常在 30–60 秒内更新。

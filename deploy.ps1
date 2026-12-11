@@ -23,4 +23,4 @@ git -c user.name='cjoroot-dot' -c user.email='cjoroot-dot@users.noreply.github.c
 git push origin HEAD:main | Out-Host
 
 $sha = git rev-parse --short HEAD
-Write-Output "pushed $sha — https://cjoroot-dot.github.io/P/"
+Write-Output "pushed $sha -> https://cjoroot-dot.github.io/P/"
